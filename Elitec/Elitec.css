@@ -1,0 +1,71 @@
+body {
+    background-repeat:no-repeat;
+    background-image: url("img/mainmenu.png");
+    background-color: #585858;
+    
+}
+
+a {
+    position:absolute;
+    font-family: Blippo, fantasy;
+    font-size: 40px;
+    word-spacing: 2px;
+    top: 157px;
+    left: 50px;
+    border-left-width: 5px;
+    border-right-width: 5px;
+    border-style: double;
+    padding-right: 2px;
+    color: black;
+    background-color: rgb(164, 253, 48);
+    text-decoration: none;    
+}
+
+a:hover {
+    position:absolute;
+    font-family: Blippo, fantasy;
+    font-size: 40px;
+    word-spacing: 2px;
+    top: 157px;
+    left: 50px;
+    border-left-width: 5px;
+    border-right-width: 5px;
+    border-style: double;
+    padding-right: 2px;
+    color: black;
+    background-color: rgb(86, 134, 22);
+    text-decoration: none;
+}
+
+#Settings {
+    position:absolute;
+    font-family: Blippo, fantasy;
+    font-size: 40px;
+    word-spacing: 2px;
+    top: 235px;
+    left: 50px;
+    border-left-width: 5px;
+    border-right-width: 5px;
+    padding-right: 2px;
+    border-style: double;
+    color: black;
+    background-color: rgb(164, 253, 48);
+    text-decoration: none; 
+}
+
+#Settings:hover{
+    position:absolute;
+    font-family: Blippo, fantasy;
+    font-size: 40px;
+    word-spacing: 2px;
+    top: 235px;
+    left: 50px;
+    border-left-width: 5px;
+    border-right-width: 5px;
+    border-style: double;
+    padding-right: 2px;
+    color: black;
+    background-color: rgb(86, 134, 22);
+    text-decoration: none;
+}
+

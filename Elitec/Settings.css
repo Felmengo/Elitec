@@ -1,0 +1,35 @@
+body{
+    background-repeat: no-repeat;
+    background-color: gray;
+    background-image: url("img/Settings.png");
+}
+
+a {
+    position:absolute;
+    font-family: Blippo, fantasy;
+    font-size: 30px;
+    word-spacing: 2px;
+    top: 529px;
+    border-left-width: 5px;
+    border-right-width: 5px;
+    left: 38px; 
+    border-style: double;
+    color: black;
+    background-color: rgb(164, 253, 48);
+    text-decoration: none;    
+}
+
+a:hover {
+    position:absolute;
+    font-family: Blippo, fantasy;
+    font-size: 30px;
+    word-spacing: 2px;
+    top: 529px;
+    border-left-width: 5px;
+    border-right-width: 5px;
+    left: 38px; 
+    border-style: double;
+    color: black;
+    background-color: rgb(86, 134, 22);
+    text-decoration: none;
+}
